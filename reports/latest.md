@@ -1,4 +1,4 @@
-# Deal Hunter · Londres — sam 26 déc. 17:40 UTC
+# Deal Hunter · Londres — sam 26 déc. 22:47 UTC
 
 ## Anomalies flying blue · miles
 
@@ -53,4 +53,4 @@ Rien d'exceptionnel aujourd'hui.
 ---
 - Miles : données seats.aero en cache, 60 jours maximum. Vérifie sur airfrance.fr avant de transférer des points (Amex France → Flying Blue 5:4) ; Flying Blue peut mettre un billet en attente.
 - Cash SkyTeam : Kiwi, aller-retour, jusqu'à 10 mois. Week-ends : prix les plus bas du jour, bagage cabine non garanti sur les low-cost.
-- Appels : {'seats.aero': 44}
+- Appels : {'seats.aero': 43}
