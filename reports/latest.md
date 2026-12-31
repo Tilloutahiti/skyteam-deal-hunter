@@ -1,56 +1,8 @@
-# Deal Hunter · Londres — jeu 31 déc. 13:08 UTC
+# Deal Hunter · Londres — jeu 31 déc. 19:49 UTC
 
 ## Anomalies flying blue · miles
 
-**Madrid ⇄ Miami · Business · Air France / KLM**  
-🔥 45 000 mi + 390 € l'aller · d'habitude 120 000+ · 1 j/an à ce prix  
-📅 aller 11 mars · retour 15 févr.  
-[Aller](https://seats.aero/search?date=2027-03-11&origins=MAD&destinations=MIA&applicable_cabin=business&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-02-15&origins=MIA&destinations=CDG&applicable_cabin=business&sources=flyingblue&min_seats=1)
-
-**Paris ⇄ Mexico · Premium · Air France**  
-🔥 30 000 mi + 336 € l'aller · d'habitude ~40 000  
-📅 aller 15, 17, 18, 19, 21 févr. (+51) · retour 26, 27 avr.  
-[Aller](https://seats.aero/search?date=2027-02-15&origins=CDG&destinations=MEX&applicable_cabin=premium&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-04-26&origins=MEX&destinations=AMS&applicable_cabin=premium&sources=flyingblue&min_seats=1)
-
-**Amsterdam ⇄ Singapour · Business · Air France / KLM / MH**  
-🔥 63 750 mi + 415 € l'aller · d'habitude 120 000+ · 3 j/an à ce prix  
-📅 aller 14, 15 avr. · 19 mai · retour 14 févr.  
-[Aller](https://seats.aero/search?date=2027-04-14&origins=AMS&destinations=SIN&applicable_cabin=business&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-02-14&origins=SIN&destinations=CDG&applicable_cabin=business&sources=flyingblue&min_seats=1)
-
-**New York → Dublin · Premium · Delta**  
-🔥 37 120 mi + 30 € l'aller · d'habitude ~58 500  
-📅 15 févr. · 2 mars  
-[Voir sur seats.aero](https://seats.aero/search?date=2027-02-15&origins=JFK&destinations=DUB&applicable_cabin=premium&sources=flyingblue&min_seats=1)
-
-**Amsterdam → Bali · Premium · KLM**  
-🔥 50 000 mi + 306 € l'aller · d'habitude 70 000+ · 4 j/an à ce prix  
-📅 3 mars · 14 avr. · 24 août · 1 sept.  
-[Voir sur seats.aero](https://seats.aero/search?date=2027-03-03&origins=AMS&destinations=DPS&applicable_cabin=premium&sources=flyingblue&min_seats=1)
-
-**Paris ⇄ Erevan · Business · Air France**  
-🔥 20 000 mi + 141 € l'aller · d'habitude ~44 500  
-📅 aller 16, 19, 23, 26 févr. · 2 mars (+27) · retour 15, 17, 22, 24, 27 févr. (+34)  
-[Aller](https://seats.aero/search?date=2027-02-16&origins=CDG&destinations=EVN&applicable_cabin=business&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-02-15&origins=EVN&destinations=CDG&applicable_cabin=business&sources=flyingblue&min_seats=1)
-
-**Milan ⇄ Washington · Business · Air France / Delta**  
-🔥 45 000 mi + 393 € l'aller · d'habitude 120 000+ · 8 j/an à ce prix  
-📅 aller 18, 24, 25 févr. · 10, 11 mars (+3) · retour 15 févr.  
-[Aller](https://seats.aero/search?date=2027-02-18&origins=MXP&destinations=IAD&applicable_cabin=business&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-02-15&origins=IAD&destinations=LHR&applicable_cabin=business&sources=flyingblue&min_seats=1)
-
-**Dublin ⇄ Houston · Business · Air France / Delta / KLM**  
-🔥 45 000 mi + 380 € l'aller · d'habitude 120 000+  
-📅 aller 16, 17, 18, 23, 24 févr. (+7) · retour 1 mars  
-[Aller](https://seats.aero/search?date=2027-02-16&origins=DUB&destinations=IAH&applicable_cabin=business&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-03-01&origins=IAH&destinations=CDG&applicable_cabin=business&sources=flyingblue&min_seats=1)
-
-**Dublin ⇄ Phoenix · Business · Air France / Delta / KLM**  
-🔥 45 000 mi + 391 € l'aller · d'habitude 120 000+ · 1 j/an à ce prix  
-📅 aller 17 févr. · retour 29 mars  
-[Aller](https://seats.aero/search?date=2027-02-17&origins=DUB&destinations=PHX&applicable_cabin=business&sources=flyingblue&min_seats=1) · [Retour](https://seats.aero/search?date=2027-03-29&origins=PHX&destinations=CDG&applicable_cabin=business&sources=flyingblue&min_seats=1)
-
-**Rome → Seattle · Business · Air France**  
-🔥 45 000 mi + 413 € l'aller · d'habitude 120 000+  
-📅 15, 17, 24 févr. · 1, 3 mars (+1)  
-[Voir sur seats.aero](https://seats.aero/search?date=2027-02-15&origins=FCO&destinations=SEA&applicable_cabin=business&sources=flyingblue&min_seats=1)
+Rien d'exceptionnel aujourd'hui.
 
 ## Prix cassés skyteam · cash
 
@@ -101,4 +53,4 @@ Rien d'exceptionnel aujourd'hui.
 ---
 - Miles : données seats.aero en cache, 60 jours maximum. Vérifie sur airfrance.fr avant de transférer des points (Amex France → Flying Blue 5:4) ; Flying Blue peut mettre un billet en attente.
 - Cash SkyTeam : Kiwi, aller-retour, jusqu'à 10 mois. Week-ends : prix les plus bas du jour, bagage cabine non garanti sur les low-cost.
-- Appels : {'seats.aero-pro': 86, 'seats.aero-pro-hubs': 48, 'seats.aero': 53, 'skiplagged': 160}
+- Appels : {'seats.aero': 53}
